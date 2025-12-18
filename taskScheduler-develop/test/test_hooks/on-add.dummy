@@ -1,0 +1,10 @@
+#!/bin/sh
+
+echo "on-add executed"
+
+while read -r TASK; do
+    echo "New task $TASK"
+    printf "%s\n" "$TASK"
+done
+
+exit 0
